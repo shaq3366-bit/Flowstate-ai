@@ -1,0 +1,13 @@
+[
+  {
+    "id": "73b06783-8b51-48e3-b3ae-bb809c24061c",
+    "title": "Build and deploy FlowState AI landing page",
+    "description": "Build and deploy the FlowState AI landing page to the connected GitHub repo (shaq3366-bit/Flowstate-ai).\n\nUse the design spec at `/home/team/shared/landing-page/DESIGN_SPEC.md` as your guide.\n\nRequirements:\n1. **Single HTML file** — `index.html` using Tailwind CSS (CDN). No build tools, no frameworks.\n2. **Sections**: Navigation, Hero, How It Works, Service Packages (3 tiers), Use Cases (6-card grid), AI Readiness Audit CTA, Footer\n3. **Design System**: Midnight Blue (`#0F172A`), Electric Blue (`#3B82F6`), Cyan accent (`#06B6D4`)\n4. **Lightweight**: Fast-loading, responsive, mobile-friendly\n5. **Include all copy** from the design spec — don't use placeholder text\n\nDeployment process (per WORKFLOW.md):\n1. Create a `feature/landing-page` branch from `main`\n2. Add `index.html` and a `CNAME` file (for GitHub Pages custom domain) if needed\n3. Create a pull request to `main`\n\nThe lead will review and merge.\n\nAll other assets (design specs, copy) are in /home/team/shared/ — refer to those for messaging and positioning.",
+    "status": "in-progress",
+    "created_by": "lead",
+    "assigned_to": "agent-ai-solutions-engineer",
+    "result": null,
+    "created_at": "2026-06-23 02:58:45",
+    "updated_at": "2026-06-23 02:58:45"
+  }
+]
